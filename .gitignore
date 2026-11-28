@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+Backend/dist/
+Frontend/.svelte-kit/
+Frontend/build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

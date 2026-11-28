@@ -1,0 +1,1 @@
+export default {content:['./src/**/*.{html,js,svelte,ts}'],theme:{extend:{colors:{pulse:{50:'#f4f0ff',500:'#805fe5',600:'#7653d7'}}}},plugins:[]};
